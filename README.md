@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/hero.svg?v=ascii-mint" alt="ShooterLee — Digital Media Technology at Fuzhou University" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=wave-1" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=wave-1" />
+    <img src="./assets/hero-dark.svg?v=wave-1" alt="ShooterLee — Digital Media Technology at Fuzhou University" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
