@@ -36,8 +36,8 @@
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | C / C++ (C++17), Python, SQL, LaTeX |
-| **Vision & AI** | OpenCV (DNN / ONNX), PyTorch, YOLO |
+| **Languages** | C / C++ (C++17), Python, SQL |
+| **Vision & AI** | OpenCV (DNN / ONNX), YOLO |
 | **Systems & Tools** | Qt, MySQL 8, Linux, Git, Docker |
 
 ### Selected Honors & Awards
