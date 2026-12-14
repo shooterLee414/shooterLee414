@@ -22,7 +22,7 @@
 
 ### About Me
 
-- **Jiahe Li** — Undergraduate in **Digital Media Technology**, **Maynooth International Engineering College, Fuzhou University** (English-taught Sino-Irish dual-degree program, Class of 2029 · GPA **3.83 / 4.00**).
+- **Jiahe Li** — Undergraduate in **Digital Media Technology**, **Maynooth International Engineering College, Fuzhou University** (English-taught Sino-Irish dual-degree program, Class of 2029).
 - **Research & Engineering Interests**: Computer Vision & Real-Time Object Detection, AI Information Retrieval, and Intelligent Unmanned Systems.
 - Currently exploring vision-based perception and AI retrieval pipelines under faculty supervision, while building clean, reproducible C++ and Python systems.
 
